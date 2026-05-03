@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700;800;900&amp;family=Space+Grotesk:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error-container": "#93000a",
+                    "surface": "#131313",
+                    "error": "#ffb4ab",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-secondary-container": "#c4abe1",
+                    "primary-fixed": "#ffdad4",
+                    "secondary-fixed": "#eedbff",
+                    "on-background": "#e5e2e1",
+                    "secondary": "#d6bcf4",
+                    "on-error-container": "#ffdad6",
+                    "surface-bright": "#3a3939",
+                    "background": "#131313",
+                    "primary-container": "#8b0000",
+                    "inverse-on-surface": "#313030",
+                    "on-surface": "#e5e2e1",
+                    "primary": "#ffb4a8",
+                    "on-secondary-fixed": "#25113e",
+                    "on-secondary-fixed-variant": "#523d6c",
+                    "surface-dim": "#131313",
+                    "on-primary-fixed-variant": "#920703",
+                    "surface-container-low": "#1c1b1b",
+                    "surface-container": "#201f1f",
+                    "inverse-primary": "#b52619",
+                    "outline-variant": "#5a403c",
+                    "inverse-surface": "#e5e2e1",
+                    "surface-container-high": "#2a2a2a",
+                    "surface-variant": "#353534",
+                    "on-surface-variant": "#e3beb8",
+                    "tertiary": "#c6c6c7",
+                    "tertiary-container": "#414343",
+                    "primary-fixed-dim": "#ffb4a8",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "outline": "#aa8984",
+                    "on-tertiary": "#2f3131",
+                    "surface-tint": "#ffb4a8",
+                    "secondary-fixed-dim": "#d6bcf4",
+                    "on-primary-fixed": "#410000",
+                    "on-primary": "#690000",
+                    "on-secondary": "#3b2754",
+                    "surface-container-highest": "#353534",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "on-tertiary-container": "#afafb0",
+                    "on-error": "#690005",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-primary-container": "#ff907f",
+                    "surface-container-lowest": "#0e0e0e",
+                    "secondary-container": "#523d6c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "40px",
+                    "gutter": "20px",
+                    "base": "4px",
+                    "margin": "32px",
+                    "md": "24px",
+                    "sm": "16px",
+                    "xs": "8px",
+                    "xl": "64px"
+            },
+            "fontFamily": {
+                    "body-md": ["Space Grotesk"],
+                    "stats-number": ["Lexend"],
+                    "body-lg": ["Space Grotesk"],
+                    "display-xl": ["Lexend"],
+                    "label-bold": ["Space Grotesk"],
+                    "headline-lg": ["Lexend"],
+                    "headline-md": ["Lexend"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0px", "fontWeight": "400"}],
+                    "stats-number": ["24px", {"lineHeight": "1.0", "letterSpacing": "0.02em", "fontWeight": "900"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "display-xl": ["80px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "label-bold": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-md": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+        .hard-shadow {
+            box-shadow: 8px 8px 0px 0px #2E1A47;
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(255, 180, 168, 0.3);
+        }
+        .cage-border {
+            border: 4px solid #8b0000;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="bg-zinc-950 dark:bg-black text-red-700 dark:text-red-600 font-lexend font-black uppercase tracking-tighter docked full-width top-0 border-b-4 border-red-900 dark:border-red-700 flex justify-between items-center w-full px-10 py-6 max-w-full sticky z-50">
+<div class="text-3xl font-black italic text-red-700 dark:text-red-600 tracking-tighter">IRON HEART</div>
+<nav class="hidden md:flex space-x-8">
+<a class="text-red-600 border-b-2 border-red-600 pb-1" href="#">WARRIOR PATH</a>
+<a class="text-zinc-100 hover:text-red-500 transition-colors" href="#">COMBAT SYSTEMS</a>
+<a class="text-zinc-100 hover:text-red-500 transition-colors" href="#">ARENAS</a>
+<a class="text-zinc-100 hover:text-red-500 transition-colors" href="#">STORE</a>
+</nav>
+<div class="flex items-center space-x-6">
+<span class="material-symbols-outlined text-2xl" data-icon="sports_martial_arts">sports_martial_arts</span>
+<span class="material-symbols-outlined text-2xl" data-icon="account_circle">account_circle</span>
+<button class="bg-primary-container text-white px-6 py-2 font-black hover:bg-red-700 hover:text-white transition-all transform Active:translate-y-1">JOIN THE FRAY</button>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center justify-center overflow-hidden bg-zinc-950">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-60 mix-blend-luminosity" data-alt="A gritty, high-contrast cinematic shot of a professional boxer standing in a dark, smoke-filled gym. Intense ring lights spotlight his sweat-glistening skin and battle-worn boxing gloves. The color palette is dominated by deep blacks and bruised purples, with sharp crimson red accents highlighting the determination in his eyes. The mood is raw, aggressive, and visceral, capturing the essence of neo-noir combat sports." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB47FrS68uF9C0RR-aGM0TfmtKupPJWhim6Z0Nf0DHtfNyXuKtHy9LREmGLo-0dSAJOxs3C_DCxgETe6exV4ynLY-H5xIsa5lXHQAtGivV3yiFUOPL6Z8Mo70No_ufD-03qqw6idNZjq-M5kshVlAhhVTeIdWX5YNYToecIwXOOckoKz63dQSeDOQbKyPrjPLjpg_1Cg67V2Ers-DoM7JicpkFuxsBTUW2OffdwNKGwbwDI1US1pj99lWLf-kyEni810JPXv-SRc4rl"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-black/80"></div>
+</div>
+<div class="relative z-10 max-w-5xl px-10 text-center flex flex-col items-center">
+<h1 class="font-display-xl text-display-xl text-white uppercase mb-6 leading-none italic">
+                ¿Tienes lo que hay que tener para <span class="text-primary-container">no besar la lona?</span>
+</h1>
+<p class="font-body-lg text-body-lg text-zinc-300 max-w-2xl mb-12">
+                Vive la intensidad de un combate real mezclado con una narrativa de crimen y redención. De las calles al campeonato mundial.
+            </p>
+<button class="bg-primary-container text-white font-headline-md text-headline-md px-12 py-6 cage-border hover:bg-white hover:text-primary-container transition-all uppercase italic tracking-tighter">
+                EMPIEZA TU CARRERA AHORA
+            </button>
+</div>
+</section>
+<!-- Agitation Section -->
+<section class="bg-zinc-900 py-xl border-y-4 border-red-900">
+<div class="container mx-auto px-10 grid md:grid-cols-2 gap-xl items-center">
+<div class="space-y-sm">
+<h2 class="font-headline-lg text-headline-lg text-white uppercase italic">EL ASFALTO NO TIENE PIEDAD</h2>
+<div class="h-2 w-32 bg-primary-container mb-md"></div>
+<p class="font-body-lg text-body-lg text-zinc-400">
+                    El gimnasio es tu único refugio. En la ciudad, los golpes duelen más que en el ring. Mejora tu técnica o conviértete en otra estadística de la calle.
+                </p>
+</div>
+<div class="relative">
+<div class="cage-border p-xs bg-secondary-container hard-shadow overflow-hidden">
+<img class="w-full grayscale contrast-125" data-alt="A dark, moody alleyway scene in a gritty urban environment at night. Puddles on the ground reflect flickering neon signs in blood crimson and deep purple. A lone figure in a hoodie stands in the shadows, suggesting a high-stakes crime narrative. The visual style is neo-noir, with hard shadows, high contrast, and a raw, brutalist atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSQtJCB3b07EXXJXiCJaA29OLfhcbeIZG1iYKOOkBOyAxZMHfhbMYEezMp0z1n8yn-uiBE4yLUNpnSuAyKHozqDdIyqOPVzsvQZ5c-NtovHNL0yNyqla06dBXHNjTwUc3B1lSVlS2mPF_j48QmIW9Giai0f-flFEAFSTjfzakiQUXAwdYaxyaHZ9rD-5SNGu72Zrq-UVNCFGdiHBAMynpYCMjSijNDj4H9OSjoQCVVtc90xnbws6BnKUFoW-juTwUGK4QRoDSfoQGp"/>
+</div>
+</div>
+</div>
+</section>
+<!-- RPG Features & Bento Grid -->
+<section class="py-xl px-10 max-w-7xl mx-auto">
+<h2 class="font-display-xl text-headline-lg text-center text-white mb-xl uppercase tracking-tighter italic">SISTEMAS DE <span class="text-primary-container">COMBATE</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Feature 1 -->
+<div class="md:col-span-8 bg-surface-container border-2 border-outline-variant p-md flex flex-col justify-between hard-shadow">
+<div>
+<div class="flex items-center gap-xs mb-sm">
+<span class="material-symbols-outlined text-primary" data-icon="account_tree">account_tree</span>
+<span class="font-label-bold text-label-bold text-primary uppercase">Árbol de Habilidades Dinámico</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-white mb-sm">150+ ESTILOS DE GOLPEO</h3>
+<p class="font-body-md text-body-md text-zinc-400">Personaliza tu arsenal con técnicas de la vieja escuela y trucos sucios de la calle.</p>
+</div>
+<div class="mt-md h-2 bg-secondary-container overflow-hidden">
+<div class="h-full bg-primary-container w-[85%]"></div>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="md:col-span-4 bg-secondary-container border-2 border-primary-container p-md flex flex-col items-center text-center justify-center gap-sm">
+<span class="material-symbols-outlined text-5xl text-white" data-icon="healing" data-weight="fill" style="font-variation-settings: 'FILL' 1;">healing</span>
+<h3 class="font-headline-md text-headline-md text-white leading-tight uppercase">SISTEMA DE DAÑO VISCERAL</h3>
+<p class="font-body-md text-body-md text-on-secondary-container">Cada hematoma cuenta. Siente el peso de la fatiga y las lesiones en tiempo real.</p>
+</div>
+<!-- Stats Board -->
+<div class="md:col-span-4 bg-surface-container-high border-2 border-zinc-800 p-md">
+<div class="space-y-md">
+<div>
+<div class="font-stats-number text-stats-number text-primary">98%</div>
+<div class="font-label-bold text-label-bold text-zinc-500 uppercase">FISICA DE COLISIONES</div>
+</div>
+<hr class="border-zinc-800"/>
+<div>
+<div class="font-stats-number text-stats-number text-primary">40+ H</div>
+<div class="font-label-bold text-label-bold text-zinc-500 uppercase">CAMPAÑA PRINCIPAL</div>
+</div>
+<hr class="border-zinc-800"/>
+<div>
+<div class="font-stats-number text-stats-number text-primary">0.1s</div>
+<div class="font-label-bold text-label-bold text-zinc-500 uppercase">PERFECT GUARD LATENCY</div>
+</div>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="md:col-span-8 bg-zinc-950 border-4 border-red-900 p-md relative overflow-hidden flex items-end min-h-[300px]">
+<img class="absolute inset-0 w-full h-full object-cover opacity-30 grayscale" data-alt="A close-up shot of a gritty championship belt lying on a wet concrete floor, illuminated by a single harsh overhead light. The textures of the leather and tarnished gold are visible against the dark asphalt. This image represents the 'Casta' and reputation management system of the game, with a heavy, atmospheric neo-noir visual style that emphasizes grit and the price of victory." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXbAj0NXAWDc8KPpDlyEnDrtdr-paDYB8Mut2Hw2XKZqs4VoldAcaiDRbLtG-lIJ9SBngA2IiNDhe86icZU9aqIuFxzK87RIU8b6E9iXHJzHmDEqH5ONvaAZGiw_wDeANDVABG1XMA26J-JljA7oPVoF5uZ-y63BBBGdOexr5FJzQ7Aw2Jkw3lwE-RFBze1Y_BsS_nIb9wIhBsx4YruLFAlCzYBMGZ31nEdlqrIapP7tJS_dmjs0kX5_Ms2KUYrGDlXz2WXbS_zsmw"/>
+<div class="relative z-10 w-full">
+<h3 class="font-headline-lg text-headline-lg text-white italic uppercase tracking-tighter">GESTIÓN DE "CASTA"</h3>
+<p class="font-body-lg text-body-lg text-zinc-300">Gestiona tu reputación. Tus decisiones en el pesaje y fuera del ring forjan tu leyenda.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Proof -->
+<section class="bg-black py-xl border-t-2 border-zinc-800">
+<div class="max-w-4xl mx-auto px-10 text-center">
+<span class="material-symbols-outlined text-primary-container text-4xl mb-sm" data-icon="format_quote" data-weight="fill" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<blockquote class="font-headline-md text-headline-md text-white italic leading-tight uppercase mb-md">
+                "El simulador de boxeo que <span class="text-primary-container">Hajime no Ippo</span> querría jugar y que los protagonistas de <span class="text-primary-container">Sabuesos</span> usarían para entrenar."
+            </blockquote>
+<div class="flex justify-center gap-xs">
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star_half" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="bg-primary-container py-xl relative overflow-hidden">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white/10 to-transparent"></div>
+<div class="container mx-auto px-10 text-center relative z-10">
+<h2 class="font-display-xl text-display-xl text-white uppercase italic tracking-tighter mb-sm">Conviértete en la Leyenda del Cuadrilátero.</h2>
+<div class="inline-block bg-black text-white px-md py-xs font-label-bold text-lg mb-xl tracking-widest uppercase">
+                $29.99 (Early access + Exclusive 'Bloodhound' gloves pack)
+            </div>
+<br/>
+<button class="bg-white text-primary-container font-headline-md text-headline-md px-12 py-6 hover:bg-zinc-950 hover:text-white transition-all transform active:scale-95 border-b-8 border-zinc-300 active:border-b-0 uppercase italic">
+                COMPRAR AHORA Y RECLAMAR EL TRONO
+            </button>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-zinc-950 dark:bg-zinc-900 text-red-700 dark:text-red-600 font-lexend font-bold uppercase text-xs tracking-widest border-t-4 border-red-900 flex flex-col md:flex-row justify-between items-center w-full px-12 py-12 space-y-6 md:space-y-0">
+<div class="text-xl font-black text-white">IRON HEART</div>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="text-zinc-500 hover:text-red-400 transition-colors" href="#">PRIVACY PROTOCOL</a>
+<a class="text-zinc-500 hover:text-red-400 transition-colors" href="#">TERMS OF ENGAGEMENT</a>
+<a class="text-zinc-500 hover:text-red-400 transition-colors" href="#">PRESS KIT</a>
+<a class="text-zinc-500 hover:text-red-400 transition-colors" href="#">SUPPORT</a>
+</div>
+<div class="text-zinc-500 text-center md:text-right">
+            © 2024 IRON HEART: BLOOD ON THE CANVAS. UNYIELDING GRIT PRODUCTIONS.
+        </div>
+</footer>
+</body></html>
